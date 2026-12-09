@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kasir Dapur</string>
+
+    <string name="home_title">Pengelola</string>
+    <string name="home_stock">Bahan &amp; Prep</string>
+    <string name="home_stock_desc">Bahan baku, bahan setengah jadi, dan resepnya</string>
+    <string name="home_brands">Merek &amp; Menu</string>
+    <string name="home_brands_desc">Menu, harga per platform, resep, dan opsi</string>
+
+    <string name="back">Kembali</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">Mengerti</string>
+    <string name="archive">Arsipkan</string>
+    <string name="archive_confirm_title">Arsipkan %1$s?</string>
+    <string name="archive_confirm_body">Data tidak dihapus, tetapi tidak bisa dikembalikan dari aplikasi.</string>
+    <string name="in_use_title">Tidak bisa diarsipkan</string>
+    <string name="in_use_body">Masih dipakai oleh:</string>
+    <string name="search">Cari</string>
+    <string name="name">Nama</string>
+    <string name="remove">Hapus</string>
+    <string name="empty_list">Belum ada data</string>
+    <string name="pick_hint">Pilih dari daftar, atau tambah baru</string>
+
+    <string name="stock_raw">Bahan baku</string>
+    <string name="stock_prep">Prep</string>
+    <string name="stock_add_raw">+ Bahan baku</string>
+    <string name="stock_add_prep">+ Prep</string>
+    <string name="unit">Satuan</string>
+    <string name="batch_yield">Hasil satu kali buat</string>
+    <string name="yield_summary">Sekali buat %1$s %2$s</string>
+    <string name="prep_recipe">Bahan untuk satu kali buat</string>
+    <string name="recipe">Resep</string>
+    <string name="recipe_add">+ Tambah bahan</string>
+    <string name="recipe_pick">Pilih bahan</string>
+    <string name="recipe_no_stock">Tidak ada bahan lain. Buat di menu Bahan &amp; Prep.</string>
+    <string name="qty">Jumlah</string>
+    <string name="delta_add">Tambah</string>
+    <string name="delta_subtract">Kurangi</string>
+
+    <string name="brand_add">+ Merek</string>
+    <string name="brand_edit">Ubah</string>
+
+    <string name="section_menu">Menu</string>
+    <string name="section_options">Opsi</string>
+
+    <string name="menu_add">+ Menu</string>
+    <string name="menu_price_title">Harga per platform</string>
+    <string name="menu_price_hint">Kosongkan jika tidak dijual di platform itu</string>
+    <string name="menu_groups">Grup opsi</string>
+    <string name="menu_groups_empty">Belum ada grup opsi. Buat di tab Opsi.</string>
+    <string name="not_sold">Belum ada harga</string>
+
+    <string name="group_add">+ Grup opsi</string>
+    <string name="group_min">Minimal pilih</string>
+    <string name="group_max">Maksimal pilih</string>
+    <string name="group_options">Pilihan</string>
+    <string name="group_summary">%1$d pilihan</string>
+    <string name="option_add">+ Pilihan</string>
+    <string name="option_name">Nama pilihan</string>
+    <string name="option_price_title">Tambahan harga (kosong = gratis)</string>
+    <string name="option_recipe">Perubahan bahan</string>
+    <string name="option_remove">Hapus pilihan</string>
+
+    <string name="err_name_blank">Nama wajib diisi</string>
+    <string name="err_name_taken">Nama sudah dipakai</string>
+    <string name="err_qty_format">Isi jumlah dengan angka, contoh 1000 atau 1,5 (tanpa titik ribuan)</string>
+    <string name="err_price_format">Isi harga dengan angka bulat, contoh 18000</string>
+    <string name="err_number_format">Isi minimal dan maksimal dengan angka</string>
+    <string name="err_price_negative">Harga tidak boleh minus</string>
+    <string name="err_yield_invalid">Hasil satu kali buat harus lebih dari 0</string>
+    <string name="err_recipe_qty">Jumlah bahan tidak boleh 0</string>
+    <string name="err_recipe_duplicate">Ada bahan yang dimasukkan dua kali</string>
+    <string name="err_raw_has_recipe">Bahan baku tidak punya resep</string>
+    <string name="err_ingredient_not_raw">Resep prep hanya boleh memakai bahan baku</string>
+    <string name="err_item_unavailable">Data sudah tidak tersedia. Tutup lalu buka lagi.</string>
+    <string name="err_type_locked">Jenis bahan tidak bisa diubah</string>
+    <string name="err_unit_locked">Satuan tidak bisa diubah karena sudah dipakai di resep</string>
+    <string name="err_select_range">Minimal harus 0 atau lebih, maksimal 1 atau lebih, dan minimal tidak melebihi maksimal</string>
+    <string name="err_min_exceeds">Jumlah pilihan kurang dari minimal yang harus dipilih</string>
+    <string name="err_option_name_blank">Setiap pilihan harus punya nama</string>
+    <string name="err_option_name_duplicate">Ada nama pilihan yang sama</string>
+    <string name="err_group_unavailable">Grup opsi sudah tidak tersedia</string>
+</resources>
